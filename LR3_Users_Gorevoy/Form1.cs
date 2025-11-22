@@ -17,7 +17,7 @@ namespace LR3_Users_Gorevoy
 
         public Form1()
         {
-            InitializeComponent();
+            InitializeComponent(); // Горевой Степан 46ИС
         }
 
         private void bindingNavigatorAddNewItem_Click(object sender, EventArgs e)
